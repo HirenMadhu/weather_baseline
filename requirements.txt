@@ -1,0 +1,8 @@
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+torch-geometric==2.7.0
+xarray==2026.2.0
+zarr==3.1.5
+gcsfs==2026.2.0
+numpy==2.3.5
+tqdm==4.67.3
